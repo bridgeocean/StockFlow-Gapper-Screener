@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:28:03Z",
+  "generatedAt": "2026-12-08T23:49:06Z",
   "count": 8,
   "scores": [
     {
@@ -12,6 +12,13 @@
     {
       "ticker": "TUYA",
       "price": 2.3,
+      "score": 1.0,
+      "news_hits": 0,
+      "source": "ml+polygon"
+    },
+    {
+      "ticker": "VTEX",
+      "price": 3.89,
       "score": 1.0,
       "news_hits": 0,
       "source": "ml+polygon"
@@ -34,13 +41,6 @@
       "ticker": "ALIT",
       "price": 2.08,
       "score": 0.9937,
-      "news_hits": 0,
-      "source": "ml+polygon"
-    },
-    {
-      "ticker": "VTEX",
-      "price": 3.89,
-      "score": 0.58,
       "news_hits": 0,
       "source": "ml+polygon"
     },
