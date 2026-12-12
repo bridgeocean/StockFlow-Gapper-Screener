@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:42:00Z",
+  "generatedAt": "2026-12-12T07:45:03Z",
   "count": 8,
   "scores": [
     {
@@ -17,23 +17,23 @@
       "source": "ml+polygon"
     },
     {
-      "ticker": "XRX",
-      "price": 2.72,
-      "score": 0.9509,
-      "news_hits": 0,
-      "source": "ml+polygon"
-    },
-    {
       "ticker": "VTEX",
       "price": 3.89,
-      "score": 0.58,
+      "score": 0.9873,
       "news_hits": 0,
       "source": "ml+polygon"
     },
     {
       "ticker": "WIT",
       "price": 2.86,
-      "score": 0.58,
+      "score": 0.9657,
+      "news_hits": 0,
+      "source": "ml+polygon"
+    },
+    {
+      "ticker": "XRX",
+      "price": 2.72,
+      "score": 0.9509,
       "news_hits": 0,
       "source": "ml+polygon"
     },
