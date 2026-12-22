@@ -1,25 +1,32 @@
 {
-  "generatedAt": "2026-12-21T22:40:05Z",
+  "generatedAt": "2026-12-22T19:41:05Z",
   "count": 8,
   "scores": [
     {
-      "ticker": "CRCT",
-      "price": 4.89,
+      "ticker": "XRX",
+      "price": 2.72,
       "score": 0.9999,
       "news_hits": 0,
       "source": "ml+polygon"
     },
     {
-      "ticker": "TUYA",
-      "price": 2.3,
-      "score": 0.9916,
+      "ticker": "ALIT",
+      "price": 2.08,
+      "score": 0.9991,
       "news_hits": 0,
       "source": "ml+polygon"
     },
     {
       "ticker": "WIT",
       "price": 2.86,
-      "score": 0.9703,
+      "score": 0.9987,
+      "news_hits": 0,
+      "source": "ml+polygon"
+    },
+    {
+      "ticker": "CRCT",
+      "price": 4.89,
+      "score": 0.8226,
       "news_hits": 0,
       "source": "ml+polygon"
     },
@@ -31,13 +38,6 @@
       "source": "ml+polygon"
     },
     {
-      "ticker": "ALIT",
-      "price": 2.08,
-      "score": 0.566,
-      "news_hits": 0,
-      "source": "ml+polygon"
-    },
-    {
       "ticker": "MNDO",
       "price": 1.24,
       "score": 0.566,
@@ -45,16 +45,16 @@
       "source": "ml+polygon"
     },
     {
-      "ticker": "DSWL",
-      "price": 3.56,
-      "score": 0.0,
+      "ticker": "TUYA",
+      "price": 2.3,
+      "score": 0.0155,
       "news_hits": 0,
       "source": "ml+polygon"
     },
     {
-      "ticker": "XRX",
-      "price": 2.72,
-      "score": 0.0,
+      "ticker": "DSWL",
+      "price": 3.56,
+      "score": 0.0113,
       "news_hits": 0,
       "source": "ml+polygon"
     }
