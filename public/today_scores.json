@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T20:31:12Z",
+  "generatedAt": "2026-12-29T20:56:05Z",
   "count": 8,
   "scores": [
     {
@@ -12,13 +12,6 @@
     {
       "ticker": "VTEX",
       "price": 3.89,
-      "score": 0.58,
-      "news_hits": 0,
-      "source": "ml+polygon"
-    },
-    {
-      "ticker": "WIT",
-      "price": 2.86,
       "score": 0.58,
       "news_hits": 0,
       "source": "ml+polygon"
@@ -54,6 +47,13 @@
     {
       "ticker": "ALIT",
       "price": 2.08,
+      "score": 0.002,
+      "news_hits": 0,
+      "source": "ml+polygon"
+    },
+    {
+      "ticker": "WIT",
+      "price": 2.86,
       "score": 0.002,
       "news_hits": 0,
       "source": "ml+polygon"
